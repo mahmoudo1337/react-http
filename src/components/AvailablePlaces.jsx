@@ -7,7 +7,7 @@ export default function AvailablePlaces({ onSelectPlace }) {
   useEffect(() => {
     async function fetchPlaces() {
       const response = await fetch("http://localhost:3000/places");
-      const resData = await response.json;
+      const resData = await response.json();
       setAvailablePlaces(resData.places);
     }
     fetchPlaces();
